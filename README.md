@@ -33,77 +33,41 @@
 <!--##
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=CamilleGFAlmeida&theme=rogue)](https://github.com/CamilleGFAlmeida/github-readme-activity-graph) --> 
 
-<div align="center">
 <table>
 <tr>
-<td width="66%" valign="top">
+<td width="75%" valign="top">
 
-<h3>💻 Sobre mim</h3>
-<p>
-<sub>ATUALMENTE ESTUDANDO</sub><br>
-<img src="https://img.shields.io/badge/Angular-FF69B4?style=flat&logo=angular&logoColor=white" alt="Angular"/>
-<img src="https://img.shields.io/badge/Machine_Learning-FF69B4?style=flat" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/Python-FF69B4?style=flat&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Dart-FF69B4?style=flat&logo=dart&logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/.NET-FF69B4?style=flat&logo=dotnet&logoColor=white" alt=".NET"/>
-</p>
-<p>
-🌸 <b>Back-End</b> com <code>Node.js</code>, <code>Python</code> e <code>Laravel</code><br>
-🌸 <b>Front-End</b> com <code>Angular</code> e <code>Next.js</code><br>
-<sub>✦ desenvolvimento Back-End e Front-End pela Rocketseat</sub>
-</p>
+- Atualmente estudando `Angular`, `Machine Learning`, `Python`, `Dart` e `.NET` 💻
+  - Desenvolvimento Back-End com `Node.js`, `Python` e `Laravel` pela Rocketseat.
+  - Desenvolvimento Front-End com `Angular` e `Next.js` pela Rocketseat.
 
-<h3>🎓 Formação</h3>
-<p>
-✔️ Graduada em <b>Análise e Desenvolvimento de Sistemas</b> <sub>(FATEC-SCS)</sub><br>
-📖 Cursando <b>Segurança da Informação</b> <sub>(FATEC-SCS)</sub><br>
-📖 Cursando <b>Engenharia da Computação</b> <sub>(UNIVESP-SP)</sub>
-</p>
+- Formação 🎓
+  - Graduada em **Análise e Desenvolvimento de Sistemas (FATEC-SCS)**.
+  - Cursando **Segurança da Informação (FATEC-SCS)** e **Engenharia da Computação (UNIVESP-SP)**.
 
-<h3>🌎 Idiomas</h3>
-<p>
-Estudando <b>inglês</b> ⋆ <b>coreano</b> ⋆ <b>japonês</b>
-</p>
+- Estudando os idiomas **inglês | coreano | japonês** 🌎
 
-<h3>✉️ Contato</h3>
-<p>
-<a href="mailto:camilleguillenfernandes@gmail.com"><b>camilleguillenfernandes@gmail.com</b></a> ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
-</p>
+- Contato: **camilleguillenfernandes@gmail.com** ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
+
+- 💻 Portfólio de Desenvolvimento: [Acessar](https://dev-camille.camilleguillenf-almeida.workers.dev/) 𖹭
+
+- 🎨 Portfólio Artístico: [Technical Draws](https://tecnical-draws.camilleguillenf-almeida.workers.dev/)
+
+- 🎨 Tenho um perfil de **arte chamado tecnicaldraws7**. Dê uma olhadinha no [Instagram](https://www.instagram.com/tecnicaldraws7/).
 
 </td>
-<td width="34%" align="center" valign="middle">
 
-<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="200" alt="Camille"/>
-<p><sub>⋆｡˚ ☽ ˚｡⋆</sub></p>
-<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="200" alt="Rei Hino"/>
+<td width="25%" align="center" valign="top">
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="200"/>
 
-<h3>🌐 Portfólios</h3>
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/%F0%9F%92%BB_Desenvolvimento-FF69B4?style=for-the-badge" alt="Portfólio de Desenvolvimento"/></a><br>
-<sub>projetos, habilidades e formações</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://tecnical-draws.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_Arte-FF69B4?style=for-the-badge" alt="Portfólio de Arte"/></a><br>
-<sub>meu perfil de arte <b>tecnicaldraws7</b></sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.instagram.com/tecnicaldraws7/"><img src="https://img.shields.io/badge/Instagram-FF1493?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram tecnicaldraws7"/></a><br>
-<sub>dê uma olhadinha 𖹭</sub>
-</td>
-</tr>
-</table>
+<br><br>
+
+<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="200"/>
 
 </td>
 </tr>
 </table>
-</div>
 
 <!-- <div>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=camillegfalmeida&" alt="camillegfalmeida" /></p>
