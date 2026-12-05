@@ -37,6 +37,8 @@
 <tr>
 <td width="75%" valign="middle">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=100&section=header"/>
+
 - Atualmente estudando `Angular`, `Machine Learning`, `Python`, `Dart` e `.NET` 💻
   - Desenvolvimento Back-End com `Node.js`, `Python` e `Laravel` pela Rocketseat.
   - Desenvolvimento Front-End com `Angular` e `Next.js` pela Rocketseat.
@@ -50,6 +52,8 @@
 - Contato: **camilleguillenfernandes@gmail.com** ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
 
 - 🎨 Tenho um perfil de **arte chamado tecnicaldraws7**. Dê uma olhadinha no [Instagram](https://www.instagram.com/tecnicaldraws7/).
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=100&section=footer"/>
 
 </td>
 
