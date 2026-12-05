@@ -36,48 +36,69 @@
 <div align="center">
 <table>
 <tr>
-<td width="72%" valign="top">
+<td width="66%" valign="top">
 
-<p><img src="https://img.shields.io/badge/%F0%9F%92%BB_Estudos_e_tecnologias_atuais-FF69B4?style=for-the-badge" alt="💻 Estudos e tecnologias atuais"/></p>
+<h3>💻 Sobre mim</h3>
 <p>
-Atualmente estudando <code>Angular</code>, <code>Machine Learning</code>, <code>Python</code>, <code>Dart</code> e <code>.NET</code> 💻<br>
-<sub>✦</sub> Desenvolvimento Back-End com <code>Node.js</code>, <code>Python</code> e <code>Laravel</code> pela Rocketseat.<br>
-<sub>✦</sub> Desenvolvimento Front-End com <code>Angular</code> e <code>Next.js</code> pela Rocketseat.
+<sub>ATUALMENTE ESTUDANDO</sub><br>
+<img src="https://img.shields.io/badge/Angular-FF69B4?style=flat&logo=angular&logoColor=white" alt="Angular"/>
+<img src="https://img.shields.io/badge/Machine_Learning-FF69B4?style=flat" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Python-FF69B4?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Dart-FF69B4?style=flat&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/.NET-FF69B4?style=flat&logo=dotnet&logoColor=white" alt=".NET"/>
+</p>
+<p>
+🌸 <b>Back-End</b> com <code>Node.js</code>, <code>Python</code> e <code>Laravel</code><br>
+🌸 <b>Front-End</b> com <code>Angular</code> e <code>Next.js</code><br>
+<sub>✦ desenvolvimento Back-End e Front-End pela Rocketseat</sub>
 </p>
 
-<p><img src="https://img.shields.io/badge/%F0%9F%8E%93_Forma%C3%A7%C3%A3o_acad%C3%AAmica-FF69B4?style=for-the-badge" alt="🎓 Formação acadêmica"/></p>
+<h3>🎓 Formação</h3>
 <p>
-<sub>✦</sub> Graduada em <b>Análise e Desenvolvimento de Sistemas (FATEC-SCS)</b>.<br>
-<sub>✦</sub> Cursando <b>Segurança da Informação (FATEC-SCS)</b> e <b>Engenharia da Computação (UNIVESP-SP)</b>.
+✔️ Graduada em <b>Análise e Desenvolvimento de Sistemas</b> <sub>(FATEC-SCS)</sub><br>
+📖 Cursando <b>Segurança da Informação</b> <sub>(FATEC-SCS)</sub><br>
+📖 Cursando <b>Engenharia da Computação</b> <sub>(UNIVESP-SP)</sub>
 </p>
 
-<p><img src="https://img.shields.io/badge/%F0%9F%8C%8E_Idiomas-FF69B4?style=for-the-badge" alt="🌎 Idiomas"/></p>
+<h3>🌎 Idiomas</h3>
 <p>
-Estudando os idiomas <b>inglês | coreano | japonês</b> ⋆˚✿˖°
+Estudando <b>inglês</b> ⋆ <b>coreano</b> ⋆ <b>japonês</b>
 </p>
 
-<p><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Contato-FF69B4?style=for-the-badge" alt="✉️ Contato"/></p>
+<h3>✉️ Contato</h3>
 <p>
 <a href="mailto:camilleguillenfernandes@gmail.com"><b>camilleguillenfernandes@gmail.com</b></a> ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
 </p>
 
-<p><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portf%C3%B3lios-FF69B4?style=for-the-badge" alt="🌐 Portfólios"/></p>
-<p>
-<a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Desenvolvimento-FF69B4?style=for-the-badge&labelColor=FF1493" alt="Portfólio de Desenvolvimento"/></a>
-<a href="https://tecnical-draws.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Arte-FF69B4?style=for-the-badge&labelColor=FF1493" alt="Portfólio de Arte"/></a>
-</p>
-<p>
-🎨 Tenho um perfil de <b>arte chamado tecnicaldraws7</b>. Dê uma olhadinha no <a href="https://www.instagram.com/tecnicaldraws7/">Instagram</a>. 𖹭
-</p>
+</td>
+<td width="34%" align="center" valign="middle">
+
+<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="200" alt="Camille"/>
+<p><sub>⋆｡˚ ☽ ˚｡⋆</sub></p>
+<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="200" alt="Rei Hino"/>
 
 </td>
-<td width="28%" align="center" valign="top">
+</tr>
+<tr>
+<td colspan="2" align="center">
 
-<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="200"/>
-
-<br><br>
-
-<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="200"/>
+<h3>🌐 Portfólios</h3>
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/%F0%9F%92%BB_Desenvolvimento-FF69B4?style=for-the-badge" alt="Portfólio de Desenvolvimento"/></a><br>
+<sub>projetos, habilidades e formações</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://tecnical-draws.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_Arte-FF69B4?style=for-the-badge" alt="Portfólio de Arte"/></a><br>
+<sub>meu perfil de arte <b>tecnicaldraws7</b></sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.instagram.com/tecnicaldraws7/"><img src="https://img.shields.io/badge/Instagram-FF1493?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram tecnicaldraws7"/></a><br>
+<sub>dê uma olhadinha 𖹭</sub>
+</td>
+</tr>
+</table>
 
 </td>
 </tr>
