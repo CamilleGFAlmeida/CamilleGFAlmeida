@@ -37,23 +37,23 @@
 <tr>
 <td width="75%" valign="top">
 
-**💻 Estudos atuais**
-- Estudando `Angular`, `Machine Learning`, `Python`, `Dart` e `.NET`
-- **Back-End** com `Node.js`, `Python` e `Laravel` · *Rocketseat*
-- **Front-End** com `Angular` e `Next.js` · *Rocketseat*
+- Atualmente estudando `Angular`, `Machine Learning`, `Python`, `Dart` e `.NET` 💻
+  - Desenvolvimento Back-End com `Node.js`, `Python` e `Laravel` pela Rocketseat.
+  - Desenvolvimento Front-End com `Angular` e `Next.js` pela Rocketseat.
 
-**🎓 Formação**
-- Graduada em **Análise e Desenvolvimento de Sistemas** · *FATEC-SCS*
-- Cursando **Segurança da Informação** · *FATEC-SCS*
-- Cursando **Engenharia da Computação** · *UNIVESP-SP*
+- Formação 🎓
+  - Graduada em **Análise e Desenvolvimento de Sistemas (FATEC-SCS)**.
+  - Cursando **Segurança da Informação (FATEC-SCS)** e **Engenharia da Computação (UNIVESP-SP)**.
 
-**🌎 Idiomas** · estudando **inglês** ⋆ **coreano** ⋆ **japonês**<br>
-**✉️ Contato** · [camilleguillenfernandes@gmail.com](mailto:camilleguillenfernandes@gmail.com) ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
+- Estudando os idiomas **inglês | coreano | japonês** 🌎
 
-**🌸 Portfólios**
-- 💻 **Desenvolvimento:** [Acessar](https://dev-camille.camilleguillenf-almeida.workers.dev/) 𖹭
-- 🎨 **Artístico — Technical Draws:** [Acessar](https://tecnical-draws.camilleguillenf-almeida.workers.dev/) 𖹭
-- 📷 **Instagram de arte:** [@tecnicaldraws7](https://www.instagram.com/tecnicaldraws7/)
+- Contato: **camilleguillenfernandes@gmail.com** ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
+
+- 💻 Portfólio de Desenvolvimento: [Acessar](https://dev-camille.camilleguillenf-almeida.workers.dev/) 𖹭
+
+- 🎨 Portfólio Artístico: [Technical Draws](https://tecnical-draws.camilleguillenf-almeida.workers.dev/) 𖹭
+
+- 🎨 Tenho um perfil de **arte chamado tecnicaldraws7**. Dê uma olhadinha no [Instagram](https://www.instagram.com/tecnicaldraws7/).
 
 </td>
 
