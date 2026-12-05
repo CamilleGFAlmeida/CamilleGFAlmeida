@@ -65,7 +65,9 @@
 </tr>
 </table>
 
-<h4 align="center">˚₊‧ find me around the web ‧₊˚</h4>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&repeat=false&width=400&height=35&lines=%CB%9A%E2%82%8A%E2%80%A7+find+me+around+the+web+%E2%80%A7%E2%82%8A%CB%9A" alt="find me around the web"/>
+</p>
 
 <p align="center">
 <a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/%F0%9F%92%BB_Dev_Portfolio-Desenvolvimento-FF69B4?style=for-the-badge&labelColor=1a1a1a" alt="Dev Portfolio · Desenvolvimento"/></a>
