@@ -33,39 +33,65 @@
 <!--##
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=CamilleGFAlmeida&theme=rogue)](https://github.com/CamilleGFAlmeida/github-readme-activity-graph) --> 
 
+<div align="center">
 <table>
 <tr>
-<td width="75%" valign="top">
+<td width="62%" valign="top">
 
-- Atualmente estudando `Angular`, `Machine Learning`, `Python`, `Dart` e `.NET` 💻
-  - Desenvolvimento Back-End com `Node.js`, `Python` e `Laravel` pela Rocketseat.
-  - Desenvolvimento Front-End com `Angular` e `Next.js` pela Rocketseat.
+<h4>💻 Sobre mim</h4>
+<p>
+Atualmente estudando <code>Angular</code>, <code>Machine Learning</code>, <code>Python</code>, <code>Dart</code> e <code>.NET</code>.<br>
+<sub>🔹 <b>Back-End</b> com <code>Node.js</code>, <code>Python</code> e <code>Laravel</code> pela Rocketseat</sub><br>
+<sub>🔹 <b>Front-End</b> com <code>Angular</code> e <code>Next.js</code> pela Rocketseat</sub>
+</p>
 
-- Formação 🎓
-  - Graduada em **Análise e Desenvolvimento de Sistemas (FATEC-SCS)**.
-  - Cursando **Segurança da Informação (FATEC-SCS)** e **Engenharia da Computação (UNIVESP-SP)**.
+<h4>🎓 Formação</h4>
+<p>
+✔️ Graduada em <b>Análise e Desenvolvimento de Sistemas</b> <sub>(FATEC-SCS)</sub><br>
+📚 Cursando <b>Segurança da Informação</b> <sub>(FATEC-SCS)</sub><br>
+📚 Cursando <b>Engenharia da Computação</b> <sub>(UNIVESP-SP)</sub>
+</p>
 
-- Estudando os idiomas **inglês | coreano | japonês** 🌎
+<h4>🌎 Idiomas</h4>
+<p>
+Estudando <b>inglês</b> | <b>coreano</b> | <b>japonês</b>
+</p>
 
-- Contato: **camilleguillenfernandes@gmail.com** ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
-
-- Portfólio: **https://dev-camille.camilleguillenf-almeida.workers.dev/** 𖹭
-
-- 🎨 Tenho um perfil de **arte chamado tecnicaldraws7**. Dê uma olhadinha no [Instagram](https://www.instagram.com/tecnicaldraws7/).
+<h4>✉️ Contato</h4>
+<p>
+<a href="mailto:camilleguillenfernandes@gmail.com"><b>camilleguillenfernandes@gmail.com</b></a> ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
+</p>
 
 </td>
+<td width="38%" align="center" valign="middle">
 
-<td width="25%" align="center" valign="top">
-
-<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="200"/>
-
+<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="220" alt="Camille"/>
 <br><br>
+<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="220" alt="Sailor Mars"/>
 
-<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="200"/>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<h4>𖹭 Portfólios 𖹭</h4>
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Desenvolvimento-FF69B4?style=for-the-badge&labelColor=0d1117" alt="Portfólio de Desenvolvimento"/></a><br>
+<sub>💻 Projetos, habilidades e formações</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://tecnical-draws.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Arte-FF69B4?style=for-the-badge&labelColor=0d1117" alt="Portfólio de Arte"/></a><br>
+<sub>🎨 Perfil de arte <b>tecnicaldraws7</b> · também no <a href="https://www.instagram.com/tecnicaldraws7/">Instagram</a></sub>
+</td>
+</tr>
+</table>
 
 </td>
 </tr>
 </table>
+</div>
 
 <!-- <div>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=camillegfalmeida&" alt="camillegfalmeida" /></p>
