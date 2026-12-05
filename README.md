@@ -36,57 +36,48 @@
 <div align="center">
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="72%" valign="top">
 
-<h4>💻 Sobre mim</h4>
+<p><img src="https://img.shields.io/badge/%F0%9F%92%BB_Estudos_e_tecnologias_atuais-FF69B4?style=for-the-badge" alt="💻 Estudos e tecnologias atuais"/></p>
 <p>
-Atualmente estudando <code>Angular</code>, <code>Machine Learning</code>, <code>Python</code>, <code>Dart</code> e <code>.NET</code>.<br>
-<sub>🔹 <b>Back-End</b> com <code>Node.js</code>, <code>Python</code> e <code>Laravel</code> pela Rocketseat</sub><br>
-<sub>🔹 <b>Front-End</b> com <code>Angular</code> e <code>Next.js</code> pela Rocketseat</sub>
+Atualmente estudando <code>Angular</code>, <code>Machine Learning</code>, <code>Python</code>, <code>Dart</code> e <code>.NET</code> 💻<br>
+<sub>✦</sub> Desenvolvimento Back-End com <code>Node.js</code>, <code>Python</code> e <code>Laravel</code> pela Rocketseat.<br>
+<sub>✦</sub> Desenvolvimento Front-End com <code>Angular</code> e <code>Next.js</code> pela Rocketseat.
 </p>
 
-<h4>🎓 Formação</h4>
+<p><img src="https://img.shields.io/badge/%F0%9F%8E%93_Forma%C3%A7%C3%A3o_acad%C3%AAmica-FF69B4?style=for-the-badge" alt="🎓 Formação acadêmica"/></p>
 <p>
-✔️ Graduada em <b>Análise e Desenvolvimento de Sistemas</b> <sub>(FATEC-SCS)</sub><br>
-📚 Cursando <b>Segurança da Informação</b> <sub>(FATEC-SCS)</sub><br>
-📚 Cursando <b>Engenharia da Computação</b> <sub>(UNIVESP-SP)</sub>
+<sub>✦</sub> Graduada em <b>Análise e Desenvolvimento de Sistemas (FATEC-SCS)</b>.<br>
+<sub>✦</sub> Cursando <b>Segurança da Informação (FATEC-SCS)</b> e <b>Engenharia da Computação (UNIVESP-SP)</b>.
 </p>
 
-<h4>🌎 Idiomas</h4>
+<p><img src="https://img.shields.io/badge/%F0%9F%8C%8E_Idiomas-FF69B4?style=for-the-badge" alt="🌎 Idiomas"/></p>
 <p>
-Estudando <b>inglês</b> | <b>coreano</b> | <b>japonês</b>
+Estudando os idiomas <b>inglês | coreano | japonês</b> ⋆˚✿˖°
 </p>
 
-<h4>✉️ Contato</h4>
+<p><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Contato-FF69B4?style=for-the-badge" alt="✉️ Contato"/></p>
 <p>
 <a href="mailto:camilleguillenfernandes@gmail.com"><b>camilleguillenfernandes@gmail.com</b></a> ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
 </p>
 
-</td>
-<td width="38%" align="center" valign="middle">
+<p><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portf%C3%B3lios-FF69B4?style=for-the-badge" alt="🌐 Portfólios"/></p>
+<p>
+<a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Desenvolvimento-FF69B4?style=for-the-badge&labelColor=FF1493" alt="Portfólio de Desenvolvimento"/></a>
+<a href="https://tecnical-draws.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Arte-FF69B4?style=for-the-badge&labelColor=FF1493" alt="Portfólio de Arte"/></a>
+</p>
+<p>
+🎨 Tenho um perfil de <b>arte chamado tecnicaldraws7</b>. Dê uma olhadinha no <a href="https://www.instagram.com/tecnicaldraws7/">Instagram</a>. 𖹭
+</p>
 
-<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="220" alt="Camille"/>
+</td>
+<td width="28%" align="center" valign="top">
+
+<img src="https://github.com/CamilleGFAlmeida/img-github/raw/main/avatar.png" width="200"/>
+
 <br><br>
-<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="220" alt="Sailor Mars"/>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-<h4>𖹭 Portfólios 𖹭</h4>
-<table>
-<tr>
-<td width="50%" align="center">
-<a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Desenvolvimento-FF69B4?style=for-the-badge&labelColor=0d1117" alt="Portfólio de Desenvolvimento"/></a><br>
-<sub>💻 Projetos, habilidades e formações</sub>
-</td>
-<td width="50%" align="center">
-<a href="https://tecnical-draws.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Arte-FF69B4?style=for-the-badge&labelColor=0d1117" alt="Portfólio de Arte"/></a><br>
-<sub>🎨 Perfil de arte <b>tecnicaldraws7</b> · também no <a href="https://www.instagram.com/tecnicaldraws7/">Instagram</a></sub>
-</td>
-</tr>
-</table>
+<img src="https://media.tenor.com/EcAlsge9saMAAAAM/sailor-moon-rei-hino.gif" width="200"/>
 
 </td>
 </tr>
