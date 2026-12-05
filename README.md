@@ -49,10 +49,6 @@
 
 - Contato: **camilleguillenfernandes@gmail.com** ˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗
 
-- 💻 Portfólio de Desenvolvimento: [Acessar](https://dev-camille.camilleguillenf-almeida.workers.dev/) 𖹭
-
-- 🎨 Portfólio Artístico: [Technical Draws](https://tecnical-draws.camilleguillenf-almeida.workers.dev/) 𖹭
-
 - 🎨 Tenho um perfil de **arte chamado tecnicaldraws7**. Dê uma olhadinha no [Instagram](https://www.instagram.com/tecnicaldraws7/).
 
 </td>
@@ -68,6 +64,14 @@
 </td>
 </tr>
 </table>
+
+<h4 align="center">˚₊‧ find me around the web ‧₊˚</h4>
+
+<p align="center">
+<a href="https://dev-camille.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/%F0%9F%92%BB_Dev_Portfolio-Desenvolvimento-FF69B4?style=for-the-badge&labelColor=1a1a1a" alt="Dev Portfolio · Desenvolvimento"/></a>
+&nbsp;
+<a href="https://tecnical-draws.camilleguillenf-almeida.workers.dev/"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_Art_Portfolio-Technical_Draws-FF69B4?style=for-the-badge&labelColor=1a1a1a" alt="Art Portfolio · Technical Draws"/></a>
+</p>
 
 <!-- <div>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=camillegfalmeida&" alt="camillegfalmeida" /></p>
