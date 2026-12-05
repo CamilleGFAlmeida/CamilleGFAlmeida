@@ -35,7 +35,7 @@
 
 <table>
 <tr>
-<td width="75%" valign="top">
+<td width="75%" valign="middle">
 
 - Atualmente estudando `Angular`, `Machine Learning`, `Python`, `Dart` e `.NET` 💻
   - Desenvolvimento Back-End com `Node.js`, `Python` e `Laravel` pela Rocketseat.
